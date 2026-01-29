@@ -1,0 +1,7 @@
+[
+  {"id": 1, "amount": 120, "status": "paid"},
+  {"id": 2, "amount": "x", "status": "paid"},
+  {"id": 3, "amount": 50, "status": "failed"},
+  {"id": 4, "amount": 300, "status": "paid"},
+  {"id": 5, "amount": -10, "status": "paid"}
+]
